@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://professionalport1.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://pranav-machireddy.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/pranav-machireddy-554163311"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f2937?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:machireddy12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://professionalport1.netlify.app/public/doc/resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-1f2937?style=flat-square&logo=readdotcv&logoColor=white"></a>
+  <a href="https://pranav-machireddy.netlify.app/public/doc/resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-1f2937?style=flat-square&logo=readdotcv&logoColor=white"></a>
 </p>
 
 <br>
@@ -57,6 +57,6 @@ Smart Agentic AI Workshop (ECLearnix) · CodeSpark 72-Hour Build Challenge (Unst
 <br>
 
 <p align="center">
-  My work and case studies are on my <a href="https://professionalport1.netlify.app/">portfolio</a>.
+  My work and case studies are on my <a href="https://pranav-machireddy.netlify.app/">portfolio</a>.
   I'm always glad to hear from people at <a href="mailto:machireddy12@gmail.com">machireddy12@gmail.com</a>.
 </p>
