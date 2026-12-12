@@ -1,8 +1,7 @@
 <h1 align="center">Pranav Machireddy</h1>
 
 <p align="center">
-  Computer Science undergraduate at <b>Amrita Vishwa Vidyapeetham</b> (Class of 2028)<br>
-  Full-stack and backend development, with an interest in secure system design
+  <i>Computer Science undergraduate &nbsp;|&nbsp; Full-stack and backend developer</i>
 </p>
 
 <p align="center">
@@ -12,44 +11,52 @@
   <a href="https://professionalport1.netlify.app/public/doc/resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-1f2937?style=flat-square&logo=readdotcv&logoColor=white"></a>
 </p>
 
----
+<br>
 
-### About
+I'm Pranav, a third-year Computer Science student at Amrita Vishwa Vidyapeetham. I enjoy building
+software end to end, from the database and API to the interface people actually use, and I care most
+about the decisions behind it: choosing the measure that tells the truth, keeping data honest, and
+making results that can be explained.
 
-I am a Computer Science student who enjoys building complete products, from the database and API through to the
-interface people use. Most of my work is in Java, Python and TypeScript, and I care about writing software that is
-well-tested, explains its results, and is honest about the data behind it.
+My interests sit across backend engineering, system design and application security, with a lasting
+curiosity for computer vision and for how systems can be made trustworthy. I'm looking for a software
+engineering internship where I can write real code for real users.
 
-- Currently building **CampusMatch**, a campus-hiring platform on Spring Boot and React
-- Exploring backend architecture, system design and application security
-- Four internships so far, in full-stack development, cloud, data analysis and testing
-- Open to software engineering internships
+<br>
 
-### Featured projects
+### Education
 
-| Project | What it does | Built with |
+**Amrita Vishwa Vidyapeetham**, Coimbatore (Ettimadai)<br>
+B.Tech in Computer Science and Engineering &nbsp;·&nbsp; 2024 – 2028
+
+Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems,
+Computer Networks, Principles of Functional Languages
+
+### Experience
+
+| Role | Organisation | Period |
 | --- | --- | --- |
-| [**CampusMatch**](https://github.com/Pranava-M/campusmatch) | Tells a recruiter which engineering colleges are worth a hiring drive. Ranks campuses for a role, city and offer with an explainable score from NIRF 2025 placement filings of 110 colleges, and maps over 13,000 AICTE-approved institutes. Includes a hiring pipeline, drive planner and salary benchmark. | Java 17, Spring Boot, Spring Security, PostgreSQL, React, TypeScript |
-| [**VeriCred**](https://github.com/Pranava-M/VeriCred) | Credit scoring for gig workers from their platform work history, with every decision hash-chained onto Polygon so past records cannot be quietly altered. | Python, Flask, Solidity, Polygon, Web3.py |
-| [**Bookstore Spine**](https://github.com/Pranava-M/bookstore-spine) | Full-stack bookstore with a 96-title catalogue, search, reviews, wishlist and cart behind a REST API. | MongoDB, Express, React, Node.js |
-| [**College AI Assistant**](https://github.com/Pranava-M/College-Assistant) | Reads college WhatsApp groups and pulls out timetable changes, room moves, cancellations and exam notices, using rules first and Gemini only for unclear messages. | React, TypeScript, Node.js, Express, Gemini |
-| [**Magic Karpet**](https://github.com/Pranava-M/Magic-Karpet) | Real-time invisibility filter at 19 FPS: hue masking paints a captured background over a coloured cloth, with ghost, glitch, thermal and night-vision modes. | Python, OpenCV, NumPy |
-| [**EXPOS-NITC**](https://github.com/Pranava-M/EXPOS-NITC) | An operating system built one layer at a time on the XSM machine: filesystem, bootstrap loader, interrupts and kernel stack. | SPL, XSM |
+| Cloud Computing Intern | IBM SkillsBuild | Mar – May 2026 |
+| Full-Stack Developer Intern | QSkill, SR India | Jan – Feb 2026 |
+| Data Analyst Intern | Unified Mentor | Jul – Aug 2025 |
+| Beta Tester Intern | RIVALS | May – Jun 2025 |
 
-More projects, with case studies, are on my [portfolio](https://professionalport1.netlify.app/projects).
+### Skills
 
-### Technical skills
+**Languages** &nbsp; Java · Python · C · JavaScript · TypeScript · SQL · Haskell<br>
+**Backend** &nbsp; Spring Boot · Spring Security · Node.js · Express · Flask · REST APIs<br>
+**Frontend** &nbsp; React · Next.js · Tailwind CSS<br>
+**Data and ML** &nbsp; PostgreSQL · MongoDB · MySQL · pandas · scikit-learn · OpenCV · TensorFlow · PyTorch<br>
+**Tools** &nbsp; Git · GitHub Actions · Linux · Maven · AWS · Wireshark
 
-| Area | Skills |
-| --- | --- |
-| Languages | Java, Python, C, JavaScript, TypeScript, SQL, Haskell |
-| Backend | Spring Boot, Spring Security, Node.js, Express, Flask, REST APIs, JPA / Hibernate |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS, Electron |
-| Data, ML and vision | PostgreSQL, MongoDB, MySQL, pandas, scikit-learn, OpenCV, MediaPipe, TensorFlow, PyTorch |
-| Blockchain | Solidity, Web3.py, Polygon |
-| Tools | Git, GitHub Actions, Linux, Maven, AWS, Wireshark, Cisco Packet Tracer |
-| Foundations | Data structures and algorithms, object-oriented programming, database systems, computer networks, system design, machine learning |
+### Certifications
 
-### Get in touch
+AWS Cloud Practitioner Essentials (Amazon Web Services) · Data Analytics Assessment (LearnTube.ai) ·
+Smart Agentic AI Workshop (ECLearnix) · CodeSpark 72-Hour Build Challenge (Unstop)
 
-The best way to reach me is by [email](mailto:machireddy12@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/pranav-machireddy-554163311).
+<br>
+
+<p align="center">
+  My work and case studies are on my <a href="https://professionalport1.netlify.app/">portfolio</a>.
+  I'm always glad to hear from people at <a href="mailto:machireddy12@gmail.com">machireddy12@gmail.com</a>.
+</p>
