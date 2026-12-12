@@ -17,35 +17,37 @@
 ### About
 
 I am a Computer Science student who enjoys building complete products, from the database and API through to the
-interface people use. Most of my work is in Java and Python, and I care about writing software that is
+interface people use. Most of my work is in Java, Python and TypeScript, and I care about writing software that is
 well-tested, explains its results, and is honest about the data behind it.
 
 - Currently building **CampusMatch**, a campus-hiring platform on Spring Boot and React
 - Exploring backend architecture, system design and application security
-- Open to software engineering internships and collaboration on open-source projects
+- Four internships so far, in full-stack development, cloud, data analysis and testing
+- Open to software engineering internships
 
 ### Featured projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**CampusMatch**](https://github.com/Pranava-M/campusmatch) | Helps recruiters decide which engineering colleges to visit. Ranks campuses for a role, city and offer using NIRF 2025 placement filings from 110 colleges, and maps over 13,000 AICTE-approved institutes. Includes an explainable scoring engine, hiring pipeline, drive planner and salary benchmark. | Java 17, Spring Boot, Spring Security (JWT), PostgreSQL, React, TypeScript, GitHub Actions |
-| **DSA Hand Gesture Game Hub** | Turns classic algorithms (BFS, DFS, QuickSort, backtracking Sudoku) into games controlled by hand gestures through a webcam, with the time and space complexity of each documented. | Python, OpenCV, MediaPipe, Flask |
-| **Magic Karpet** | Real-time invisibility effect: HSV colour masking and background substitution make a coloured cloth disappear from a live video feed, with six post-processing modes. | Python, OpenCV, NumPy |
-| **CineDine** | A combined cinema booking and restaurant reservation interface with an interactive seat map, live availability and menu filtering. | HTML, CSS, JavaScript |
-| **Hand Gesture Volume Control** | Controls system volume with hand gestures: an open hand, a fist and a thumbs-up map to volume up, down and mute. | Python, MediaPipe, Flask, PyAutoGUI |
+| [**CampusMatch**](https://github.com/Pranava-M/campusmatch) | Tells a recruiter which engineering colleges are worth a hiring drive. Ranks campuses for a role, city and offer with an explainable score from NIRF 2025 placement filings of 110 colleges, and maps over 13,000 AICTE-approved institutes. Includes a hiring pipeline, drive planner and salary benchmark. | Java 17, Spring Boot, Spring Security, PostgreSQL, React, TypeScript |
+| [**VeriCred**](https://github.com/Pranava-M/VeriCred) | Credit scoring for gig workers from their platform work history, with every decision hash-chained onto Polygon so past records cannot be quietly altered. | Python, Flask, Solidity, Polygon, Web3.py |
+| [**Bookstore Spine**](https://github.com/Pranava-M/bookstore-spine) | Full-stack bookstore with a 96-title catalogue, search, reviews, wishlist and cart behind a REST API. | MongoDB, Express, React, Node.js |
+| [**College AI Assistant**](https://github.com/Pranava-M/College-Assistant) | Reads college WhatsApp groups and pulls out timetable changes, room moves, cancellations and exam notices, using rules first and Gemini only for unclear messages. | React, TypeScript, Node.js, Express, Gemini |
+| [**Magic Karpet**](https://github.com/Pranava-M/Magic-Karpet) | Real-time invisibility filter at 19 FPS: hue masking paints a captured background over a coloured cloth, with ghost, glitch, thermal and night-vision modes. | Python, OpenCV, NumPy |
+| [**EXPOS-NITC**](https://github.com/Pranava-M/EXPOS-NITC) | An operating system built one layer at a time on the XSM machine: filesystem, bootstrap loader, interrupts and kernel stack. | SPL, XSM |
 
-Case studies and demos for each project are on my [portfolio](https://professionalport1.netlify.app/case-studies).
+More projects, with case studies, are on my [portfolio](https://professionalport1.netlify.app/projects).
 
 ### Technical skills
 
 | Area | Skills |
 | --- | --- |
 | Languages | Java, Python, C, JavaScript, TypeScript, SQL, Haskell |
-| Backend | Spring Boot, Spring Security, REST APIs, Flask, JPA / Hibernate, Flyway |
-| Frontend | React, HTML, CSS, Tailwind CSS |
-| Data and computer vision | PostgreSQL, MySQL, SQLite, OpenCV, MediaPipe, NumPy, TensorFlow, PyTorch |
+| Backend | Spring Boot, Spring Security, Node.js, Express, Flask, REST APIs, JPA / Hibernate |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS, Electron |
+| Data, ML and vision | PostgreSQL, MongoDB, MySQL, pandas, scikit-learn, OpenCV, MediaPipe, TensorFlow, PyTorch |
 | Blockchain | Solidity, Web3.py, Polygon |
-| Tools | Git, GitHub Actions, Linux, Maven, VS Code, Wireshark, Cisco Packet Tracer, Keil µVision |
+| Tools | Git, GitHub Actions, Linux, Maven, AWS, Wireshark, Cisco Packet Tracer |
 | Foundations | Data structures and algorithms, object-oriented programming, database systems, computer networks, system design, machine learning |
 
 ### Get in touch
