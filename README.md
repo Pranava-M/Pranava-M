@@ -36,7 +36,7 @@ Computer Networks, Principles of Functional Languages
 
 | Role | Organisation | Period |
 | --- | --- | --- |
-| Cloud Computing Intern | IBM SkillsBuild | Mar – May 2026 |
+| Cloud Computing Intern | IBM  | Mar – May 2026 |
 | Full-Stack Developer Intern | QSkill, SR India | Jan – Feb 2026 |
 | Data Analyst Intern | Unified Mentor | Jul – Aug 2025 |
 | Beta Tester Intern | RIVALS | May – Jun 2025 |
